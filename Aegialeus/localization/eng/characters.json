@@ -1,3 +1,17 @@
 {
-  
+  "AEGIALEUS-AEGIALEUS.aromaPrinciple": "Lore",
+  "AEGIALEUS-AEGIALEUS.banter.alive.endTurnPing": "Co-op hurry up end turn ping message",
+  "AEGIALEUS-AEGIALEUS.banter.dead.endTurnPing": "...",
+  "AEGIALEUS-AEGIALEUS.cardsModifierDescription": "__ cards will now appear in rewards and shops.",
+  "AEGIALEUS-AEGIALEUS.cardsModifierTitle": "__ Cards",
+  "AEGIALEUS-AEGIALEUS.description": "Character Selection\nScreen Description",
+  "AEGIALEUS-AEGIALEUS.eventDeathPrevention": "Co-op survival line",
+  "AEGIALEUS-AEGIALEUS.goldMonologue": "Line spoken when obtaining a large amount of gold",
+  "AEGIALEUS-AEGIALEUS.possessiveAdjective": "his/her/its",
+  "AEGIALEUS-AEGIALEUS.pronounObject": "him/her/it",
+  "AEGIALEUS-AEGIALEUS.pronounPossessive": "his/hers/its",
+  "AEGIALEUS-AEGIALEUS.pronounSubject": "he/she/it",
+  "AEGIALEUS-AEGIALEUS.shortTitle": "Aegialeus",
+  "AEGIALEUS-AEGIALEUS.title": "The Aegialeus",
+  "AEGIALEUS-AEGIALEUS.titleObject": "The Aegialeus"
 }
