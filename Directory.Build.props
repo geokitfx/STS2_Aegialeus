@@ -1,0 +1,23 @@
+<Project>
+    <PropertyGroup>
+        <!-- Megadot current version is 4.5.1, and the game won't load your .pck if the Godot version used is newer. -->
+        <!-- MegaDot / Godot 4.5.1 mono executable used for export-pack when publishing -->
+        <GodotPath>C:/Users/rsall/megadot/MegaDot_v4.5.1-stable_mono_win64.exe</GodotPath>
+
+        <!-- If sts2 is not found automatically, uncomment the following and set it manually -->
+        <!-- <Sts2Path>?/steamapps/common/Slay the Spire 2</Sts2Path> -->
+
+
+        <!--  Everything below her was Taken From lamali292's "The Watcher" mod for STS2 -->
+
+        <!-- Path to your Steam library's steamapps folder -->
+        <SteamLibraryPath>C:\Program Files (x86)\Steam\steamapps</SteamLibraryPath>
+        <!-- Optional: two game installs (beta + public branch). Sts2Branch picks the one the mod is built
+             against / deployed to; build/test.ps1 runs the tests on both. Leave out to use SteamLibraryPath. -->
+        <Sts2Branch>beta</Sts2Branch>
+        <Sts2BetaPath>C:\...\sts2-beta\Slay the Spire 2</Sts2BetaPath>
+        <Sts2PublicPath>C:\...\sts2-public\Slay the Spire 2</Sts2PublicPath>
+        <!-- Mirror ExportDebug builds into the mods/ folder next to MoDot (needed to run the mod in the editor) -->
+        <CopyToGodotMods>true</CopyToGodotMods>
+    </PropertyGroup>
+</Project>
